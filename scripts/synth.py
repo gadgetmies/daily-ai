@@ -14,9 +14,18 @@ import subprocess
 import sys
 import tempfile
 
-import numpy as np
-import soundfile as sf
-from kokoro_onnx import Kokoro
+try:
+    import numpy as np
+    import soundfile as sf
+    from kokoro_onnx import Kokoro
+except ImportError:
+    # setup_tts.sh falls back to a venv when the system pip install fails.
+    # Re-exec under that interpreter so callers can keep using plain python3.
+    _venv = os.environ.get("TTS_VENV", "/tmp/tts")
+    _venv_py = os.path.join(_venv, "bin", "python3")
+    if os.path.exists(_venv_py) and os.path.realpath(sys.prefix) != os.path.realpath(_venv):
+        os.execv(_venv_py, [_venv_py] + sys.argv)
+    raise
 
 MODEL_DIR = os.environ.get("MODEL_DIR", "/tmp/kokoro")
 CHUNK_CHARS = 350

@@ -12,8 +12,22 @@ REL="https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v
 
 mkdir -p "$MODEL_DIR"
 
-python3 -c "import kokoro_onnx, soundfile" 2>/dev/null || \
-  SETUPTOOLS_USE_DISTUTILS=stdlib pip install --break-system-packages -q kokoro-onnx soundfile "misaki[en]"
+# Debian's patched setuptools can break legacy sdist builds (docopt, pulled in
+# by misaki) with either "setuptools is not available in the build environment"
+# or "AttributeError: install_layout". When the system install fails, fall back
+# to a venv with its own pip/setuptools; synth.py re-execs itself under it.
+TTS_VENV="${TTS_VENV:-/tmp/tts}"
+if ! python3 -c "import kokoro_onnx, soundfile, misaki" 2>/dev/null; then
+  SETUPTOOLS_USE_DISTUTILS=stdlib pip install --break-system-packages -q \
+    kokoro-onnx soundfile "misaki[en]" 2>/dev/null || true
+fi
+if ! python3 -c "import kokoro_onnx, soundfile, misaki" 2>/dev/null; then
+  echo "system pip install failed - using venv at $TTS_VENV"
+  [[ -x "$TTS_VENV/bin/python3" ]] || python3 -m venv "$TTS_VENV"
+  "$TTS_VENV/bin/python3" -c "import kokoro_onnx, soundfile, misaki" 2>/dev/null || \
+    "$TTS_VENV/bin/pip" install -q kokoro-onnx soundfile "misaki[en]"
+  "$TTS_VENV/bin/python3" -c "import kokoro_onnx, soundfile, misaki"
+fi
 
 fetch() {
   local name="$1" min_bytes="$2"
