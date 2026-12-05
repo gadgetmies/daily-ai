@@ -12,8 +12,21 @@ REL="https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v
 
 mkdir -p "$MODEL_DIR"
 
-python3 -c "import kokoro_onnx, soundfile" 2>/dev/null || \
-  SETUPTOOLS_USE_DISTUTILS=stdlib pip install --break-system-packages -q kokoro-onnx soundfile "misaki[en]"
+if ! python3 -c "import kokoro_onnx, soundfile" 2>/dev/null; then
+  # docopt (via num2words) ships only an sdist, and Debian's patched setuptools
+  # can't build it. Build its wheel in a throwaway venv with stock setuptools.
+  if ! python3 -c "import docopt" 2>/dev/null; then
+    BV="$(mktemp -d)"
+    python3 -m venv "$BV/venv"
+    "$BV/venv/bin/pip" install -q -U pip setuptools wheel
+    "$BV/venv/bin/pip" wheel -q --no-deps -w "$BV/wh" docopt
+    pip install --break-system-packages -q "$BV"/wh/docopt-*.whl
+    rm -rf "$BV"
+  fi
+  # --only-binary stops pip backtracking to a spacy 4 dev sdist that can't build.
+  pip install --break-system-packages -q --only-binary=spacy,thinc,blis \
+    kokoro-onnx soundfile "misaki[en]"
+fi
 
 fetch() {
   local name="$1" min_bytes="$2"
