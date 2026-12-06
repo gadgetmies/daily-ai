@@ -12,8 +12,11 @@ REL="https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v
 
 mkdir -p "$MODEL_DIR"
 
+# synth.py needs only kokoro-onnx and soundfile. Don't add misaki[en]: it pulls
+# in num2words -> docopt, a setup.py-only sdist that fails to build against
+# Debian's system setuptools on Python 3.13.
 python3 -c "import kokoro_onnx, soundfile" 2>/dev/null || \
-  SETUPTOOLS_USE_DISTUTILS=stdlib pip install --break-system-packages -q kokoro-onnx soundfile "misaki[en]"
+  pip install --break-system-packages -q kokoro-onnx soundfile
 
 fetch() {
   local name="$1" min_bytes="$2"
