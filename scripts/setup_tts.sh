@@ -12,8 +12,11 @@ REL="https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v
 
 mkdir -p "$MODEL_DIR"
 
+# synth.py only needs kokoro-onnx and soundfile. "misaki[en]" was dropped: its
+# dependency chain (num2words -> docopt sdist, spacy -> old sdist backtracking)
+# fails to build under Debian's patched setuptools.
 python3 -c "import kokoro_onnx, soundfile" 2>/dev/null || \
-  SETUPTOOLS_USE_DISTUTILS=stdlib pip install --break-system-packages -q kokoro-onnx soundfile "misaki[en]"
+  pip install --break-system-packages -q kokoro-onnx soundfile
 
 fetch() {
   local name="$1" min_bytes="$2"
