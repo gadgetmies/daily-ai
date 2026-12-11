@@ -12,8 +12,19 @@ REL="https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v
 
 mkdir -p "$MODEL_DIR"
 
-python3 -c "import kokoro_onnx, soundfile" 2>/dev/null || \
-  SETUPTOOLS_USE_DISTUTILS=stdlib pip install --break-system-packages -q kokoro-onnx soundfile "misaki[en]"
+if ! python3 -c "import kokoro_onnx, soundfile, misaki" 2>/dev/null; then
+  # docopt (via num2words) ships only an sdist, and Debian's patched setuptools
+  # can't build it (install_layout error; no stdlib distutils on 3.13). A fresh
+  # setuptools in /usr/local lets it build without isolation.
+  python3 -c "import docopt" 2>/dev/null || {
+    pip install --break-system-packages -q -U --ignore-installed setuptools
+    pip install --break-system-packages -q --no-build-isolation docopt
+  }
+  # Force wheels for spaCy's compiled deps: source-building blis fails.
+  pip install --break-system-packages -q --prefer-binary \
+    --only-binary=spacy,thinc,blis,cymem,preshed,murmurhash,srsly,numpy \
+    kokoro-onnx soundfile "misaki[en]"
+fi
 
 fetch() {
   local name="$1" min_bytes="$2"
