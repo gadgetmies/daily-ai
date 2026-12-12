@@ -12,8 +12,11 @@ REL="https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v
 
 mkdir -p "$MODEL_DIR"
 
+# --only-binary: without it pip may backtrack to old spaCy deps (thinc/blis)
+# whose sdists no longer build under current setuptools in build isolation.
 python3 -c "import kokoro_onnx, soundfile" 2>/dev/null || \
-  SETUPTOOLS_USE_DISTUTILS=stdlib pip install --break-system-packages -q kokoro-onnx soundfile "misaki[en]"
+  SETUPTOOLS_USE_DISTUTILS=stdlib pip install --break-system-packages -q \
+    --only-binary=:all: kokoro-onnx soundfile "misaki[en]"
 
 fetch() {
   local name="$1" min_bytes="$2"
