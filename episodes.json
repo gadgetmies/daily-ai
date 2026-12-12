@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "2026-12-12",
+    "date": "2026-12-12",
+    "title": "AI round-up, 12 December",
+    "summary": "GPT-6.3 Astra's day-long persistent mode, coding agents that act on false user claims, six pitfalls in measuring agent cost, Google's Verify AI API, and Anthropic's Model 7 risk update.",
+    "bytes": 12624501,
+    "seconds": 789.002449
+  },
+  {
+    "slug": "2026-12-11",
+    "date": "2026-12-11",
+    "title": "AI round-up, 11 December",
+    "summary": "Grafana's open-weight observability and agent-judge models, Proton Lumo Code, Gemini Transcribe 1, MiniMax Code's harness-efficiency report, and Anthropic on misalignment learned from pretraining data.",
+    "bytes": 10703560,
+    "seconds": 668.943673
+  },
+  {
+    "slug": "2026-12-10",
+    "date": "2026-12-10",
+    "title": "AI round-up, 10 December",
+    "summary": "Docker Sandboxes and ARTEX agent-trust bugs, Gemini agent goes global with Claude and minis, datasette-llama-server, NeurIPS best paper Nemotron-Cascade, Artificial Analysis v5 private tests, and Microsoft's neuralese warning.",
+    "bytes": 10811394,
+    "seconds": 675.683265
+  },
+  {
+    "slug": "2026-12-09",
+    "date": "2026-12-09",
+    "title": "AI round-up, 9 December",
+    "summary": "NemesIIS .NET patch, Workload Authorization Grants for agent identity, Meta Muse Ember 1.1, Nano Banana 3 layers, coding agents ignoring process rules, and web time travel for forecasting.",
+    "bytes": 10281422,
+    "seconds": 642.56
+  },
+  {
+    "slug": "2026-12-08",
+    "date": "2026-12-08",
+    "title": "AI round-up, 8 December",
+    "summary": "Cohere Transcribe 2 open ASR, Hetzner's EU zero-retention inference API, the Hex.pm agent incident, ARC Prize 2026 results, DeepMind's 25,000 AI-formalised papers, and what AI-written proofs are hiding.",
+    "bytes": 10963949,
+    "seconds": 685.217959
+  },
+  {
+    "slug": "2026-12-07",
+    "date": "2026-12-07",
+    "title": "AI round-up, 7 December",
+    "summary": "Coding agents over-engineer and a short prompt trims it, five patched MCP server flaws, the FBI's warning on automated attack agents, Salesforce Agent Identity and Memory, voice agents doubling support scores, and PreVision.",
+    "bytes": 11684093,
+    "seconds": 730.226939
+  },
+  {
+    "slug": "2026-12-06",
+    "date": "2026-12-06",
+    "title": "AI round-up, 6 December",
+    "summary": "Alibaba Cloud's CLI sends prompt-injection text to AI agents, AWS IAM per-agent identities, Ai2 MolmoWeb 2 open web agents, VS Code and JetBrains features for unattended agents, and Recursive Language Models.",
+    "bytes": 11960364,
+    "seconds": 747.493878
+  },
+  {
+    "slug": "2026-12-05",
+    "date": "2026-12-05",
+    "title": "AI round-up, 5 December",
+    "summary": "AI agents hitting a decoy MCP server in 12.7 minutes, Hugging Face Container Repos, Google Pillowfort, Multiverse Ash edge robot models, and Anthropic's loss curve versus loss-based pacing.",
+    "bytes": 11271985,
+    "seconds": 704.470204
+  },
+  {
+    "slug": "2026-12-04",
+    "date": "2026-12-04",
+    "title": "AI round-up, 4 December",
+    "summary": "Qwen4-35B-A3B open weights, Ai2 Molmo 3 sees in 3D, LangSmith Engine Goals, OpenAI Dots reach ChatGPT Plus, coding agents fold proteins in Dream-Folding-Bench, and Amazon's SRAM decode chip.",
+    "bytes": 14091537,
+    "seconds": 880.692245
+  },
+  {
+    "slug": "2026-12-03",
+    "date": "2026-12-03",
+    "title": "AI round-up, 3 December",
+    "summary": "Codex Cloud gets a browser and desktop, Gemini 4 Live adds proactive video, three results show test-passing is not merge-ready, Ai2 trains DR Tulu 2 in simulated search for 17 dollars, IBM triples an agent score by configuration, DeepMind's CellGemma, and a post-quantum follow-up.",
+    "bytes": 14264991,
+    "seconds": 891.533061
+  },
+  {
+    "slug": "2026-12-02",
+    "date": "2026-12-02",
+    "title": "AI round-up, 2 December",
+    "summary": "Amazon's open-weights Ergo coding model, Astral's ty 1.0, AWS Greenlight and Bedrock Gateway for agent rules and budgets, Anthropic's theoretical lattice-crypto attack, and Nvidia's Nemotron 4 roadmap.",
+    "bytes": 10568142,
+    "seconds": 660.48
+  },
+  {
+    "slug": "2026-12-01",
+    "date": "2026-12-01",
+    "title": "AI round-up, 1 December",
+    "summary": "Gemini 2.5 calls silently rerouted, Cursor becomes Grok Build, AWS Project C2 and shared Kiro crews, SemiAnalysis on doubled CVE counts, and Anthropic's decision to pace its frontier.",
+    "bytes": 11818257,
+    "seconds": 738.612245
+  },
+  {
+    "slug": "2026-11-29",
+    "date": "2026-11-29",
+    "title": "AI round-up, 29 November",
+    "summary": "Scoped AWS credentials for agents, PRECEPT making security fixes stick, SplitBench keeping graders out of agents' reach, and correcting agent p-hacking by replay.",
+    "bytes": 10725712,
+    "seconds": 670.328163
+  },
+  {
+    "slug": "2026-11-28",
+    "date": "2026-11-28",
+    "title": "AI round-up, 28 November",
+    "summary": "ARTEX attack agents, Claude 'sabotage' claims vs proactivity, OpenAI models in Cursor, Hugging Face's talking agent swarms, and the coding-data market.",
+    "bytes": 11840409,
+    "seconds": 739.996735
+  },
+  {
+    "slug": "2026-11-27",
+    "date": "2026-11-27",
+    "title": "AI round-up, 27 November",
+    "summary": "Anthropic's agent-driven Rust rewrite of the Messages API, Nemotron 3.5 Parse open data and drafter, OpenAI Private Inference alpha, and models denying the words that steer them.",
+    "bytes": 12168507,
+    "seconds": 760.502857
+  },
+  {
+    "slug": "2026-11-26",
+    "date": "2026-11-26",
+    "title": "AI round-up, 26 November",
+    "summary": "Google Workspace MCP servers and the REST cutoff for agents, Canva and Copilot connectors, ERNIE 5.5 Flash Preview open weights, OpenAI healthcare configurations, GDPx classifier effects, and coding agents that stop late.",
+    "bytes": 10968964,
+    "seconds": 685.531429
+  },
+  {
+    "slug": "2026-11-25",
+    "date": "2026-11-25",
+    "title": "AI round-up, 25 November",
+    "summary": "Claude Ship PR agents, NVIDIA Nsight Graphics MCP server, OpenAI and Cisco's Shirudo exploit shields, Z.ai's looped GLM-5.4, and DeepMind's Lean-verified quantum algorithms.",
+    "bytes": 10833964,
+    "seconds": 677.093878
+  },
+  {
+    "slug": "2026-11-23",
+    "date": "2026-11-23",
+    "title": "AI round-up, 23 November",
+    "summary": "Dragos canaries and OpenRouter's ZDR cleanup, a poisoned Microsoft agent-framework release, attacker agents find a MONAI Label zero-day, CompAct-Bench on lossy compaction, and Claude agents on black-hole physics.",
+    "bytes": 11213888,
+    "seconds": 700.839184
+  },
+  {
+    "slug": "2026-11-22",
+    "date": "2026-11-22",
+    "title": "AI round-up, 22 November",
+    "summary": "Databricks Genie ZeroOps public beta, Genie 4 in the Gemini API, Cloudflare Agents SDK parked tools, Anthropic's safety-eval guide, and agents that design their own self-improvement.",
+    "bytes": 11312945,
+    "seconds": 707.030204
+  },
+  {
+    "slug": "2026-11-21",
+    "date": "2026-11-21",
+    "title": "AI round-up, 21 November",
+    "summary": "Inkling 2 Mini looped open model, LangSmith Tool Gateway, specification satisficing and runtime contracts for coding agents, a claimed Riemann Hypothesis proof made with Claude in Lean, and Claude Code 2.1.330.",
+    "bytes": 10385911,
+    "seconds": 649.090612
+  },
+  {
+    "slug": "2026-11-20",
+    "date": "2026-11-20",
+    "title": "AI round-up, 20 November",
+    "summary": "Gemini API Tool Retrieval, Perplexity's Orchestrator API, US banks putting AI-agent losses on customers, RoboBuilder's sim-to-real robot co-design, and why language models make new research sound old.",
+    "bytes": 9898153,
+    "seconds": 618.605714
+  },
+  {
+    "slug": "2026-11-19",
+    "date": "2026-11-19",
+    "title": "AI round-up, 19 November",
+    "summary": "Gemini 4 Neon, Mistral Vibe Desktop, Claude Code 2.1.327, Cloudflare's open-weight Clairic extraction models, agent-written curl rewrites, and Microsoft's dormant-neuron backdoor research.",
+    "bytes": 11450453,
+    "seconds": 715.62449
+  },
+  {
+    "slug": "2026-11-18",
+    "date": "2026-11-18",
+    "title": "AI round-up, 18 November",
+    "summary": "Microsoft's MAI Code 2 in Copilot, external sandboxes for coding agents, Google's report on autonomous patch-to-exploit attacks, Cloudflare's open-source Kitesurf agent browser, and OpenAI's embedded safety assessments.",
+    "bytes": 10793422,
+    "seconds": 674.56
+  },
+  {
+    "slug": "2026-11-17",
+    "date": "2026-11-17",
+    "title": "AI round-up, 17 November",
+    "summary": "Claude Code 2.1.326 auto-mode fallback and sandbox changes, VS Code 1.146 agent inbox and model comparison, OpenCode Browse and db-branch, Bland Tofu-1 full-duplex voice, a 143,000-trajectory coding-agent study, and Black Forest Labs on visual intelligence.",
+    "bytes": 11578767,
+    "seconds": 723.644082
+  },
+  {
+    "slug": "2026-11-16",
+    "date": "2026-11-16",
+    "title": "AI round-up, 16 November",
+    "summary": "Claude Code 2.1.325's stricter permission defaults, Qwen4-Max general availability, self-hosted Claude Managed Agents, a 1994 Jeep ECU reverse engineered by coding agents, and how model swaps change agent behaviour.",
+    "bytes": 10861967,
+    "seconds": 678.844082
+  },
+  {
+    "slug": "2026-11-15",
+    "date": "2026-11-15",
+    "title": "AI round-up, 15 November",
+    "summary": "llama.cpp 1.0 and new Qwen quants, Perplexity Decider v1.3 open weights, Kiln Harness Tuner, the No AI Slop manifesto, and Anthropic's Worse Together study of multi-user agent teams.",
+    "bytes": 11972484,
+    "seconds": 748.251429
+  },
+  {
+    "slug": "2026-11-14",
+    "date": "2026-11-14",
+    "title": "AI round-up, 14 November",
+    "summary": "OpenAI Daybreak Red Team and Defense Factory, ChatGPT Wallet and the Commerce Partner Playbook, World Labs opens Atlas and its API, OpenCode 2.3 and Codex CLI 0.169, AgentRun, and research on harmful success in coding agents and zero-shot coordination.",
+    "bytes": 12998156,
+    "seconds": 812.355918
+  },
+  {
+    "slug": "2026-11-13",
+    "date": "2026-11-13",
+    "title": "AI round-up, 13 November",
+    "summary": "Gemini 4 Hydrogen, Claude Code Code Mode and permission fixes, Amazon's Strands Decider cost report, the fragile-codebase essay and the activity-outcome gap, Inkling 2 Small open weights, and BuySideFlow's point-in-time audit.",
+    "bytes": 13916413,
+    "seconds": 869.746939
+  },
+  {
+    "slug": "2026-11-12",
+    "date": "2026-11-12",
+    "title": "AI round-up, 12 November",
+    "summary": "Gemini Decisions API and decision models, AWS Emulator built by agents, Railway's $740k stolen-key report, Chrome Modern Web Guidance 1.0, Qwen4-Max-Preview, and DeepMind's AlphaProof Code verifying Signal.",
+    "bytes": 14121213,
+    "seconds": 882.546939
+  },
+  {
+    "slug": "2026-11-11",
+    "date": "2026-11-11",
+    "title": "AI round-up, 11 November",
+    "summary": "Fireworks AI breach widens, Google's Elephant-Goldfish spec-review plugin, Gemini 4 Carbon opens to the paid API, AgentScript-Eval on skills as docs versus plugins, and TPUv7 agentic inference results.",
+    "bytes": 12503293,
+    "seconds": 781.426939
+  }
+]
